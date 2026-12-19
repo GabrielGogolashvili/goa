@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+</head>
+<body>
+    <div class="navbar">
+        <div class="navlogo">
+            <img src="project2img/images_(1)_bg_removed.png.png" alt="">
+        </div>
+        <div class="divnavmiddle">
+            <ul class="navbarmiddle">
+                <a href="index.html"><li>Home</li></a>
+                <a href="aboutus.html"><li>About Us</li></a>
+                <a class="active" href="contact.html"><li>Contact</li></a>
+            </ul>
+        </div>            
+        <div class="divnavright">
+            <a href="register.html" class="navbarright"><button >Register</button></a>
+        </div>
+    </div>
+    <h1 style="color: white; font-size: 40px; width: 100%; text-align: center; margin-top: 150px; margin-bottom: 100px;">CONTACT US</h1>
+    <main>
+        <section class="contactlayout">
+            <div class="contactform">
+                <form>
+                    <p class="formheading">Report an issue:</p>
+
+                    <div class="formrow">
+                        <label for="name">Name:</label>
+                        <input type="text" id="name" name="name" title="Enter your name" placeholder="Enter your name">
+                    </div>
+
+                    <div class="formrow">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" title="Enter your email" placeholder="Enter your mail">
+                    </div>
+
+                    <div class="formrow">
+                        <label for="subject">Subject:</label>
+                        <select id="subject" name="subject">
+                            <option value="">--Please choose a subject--</option>
+                            <option value="general">scam</option>
+                            <option value="support">bug/website problem</option>
+                            <option value="abuse">abusive behavior</option>
+                            <option value="copyright">copyright violation</option>
+                            <option value="payment">payment issue</option>
+                            <option value="other">other</option>
+                        </select>
+                    </div>
+
+                    <label class="reportlabel" for="message">Report:</label>
+                    <div class="messagecontainer">
+                        <textarea id="message" name="message" rows="5" placeholder="Write your Report here"></textarea>
+                    </div>
+
+                    <button class="sendbutton" type="submit">Send</button>
+                </form>
+            </div>
+
+            <div class="location">
+                <p class="locationheading">Our Location on the Map:</p>
+                <iframe
+                    src="https://www.google.com/maps?q=123%20Main%20St,%20San%20Francisco,%20CA%2094105&output=embed"
+                    title="Our location on Google Maps"
+                    loading="lazy"
+                    allowfullscreen>
+                </iframe>
+            </div>
+        </section>
+    </main>
+
+    <div style="color: whitesmoke; line-height: 25px;" class="contactinfo">
+        <p>Address: 123 Street, tbilisi</p>
+        <p>Email: goa.academy@gmail.com | Phone: +599 000 000</p>
+        <strong>Bussiness Hours:</strong>
+        <p>Monday: 9:00 AM – 6:00 PM</p>
+        <p>Tuesday: 9:00 AM – 6:00 PM</p>
+        <p>Wednesday: 9:00 AM – 6:00 PM</p>
+        <p>Thursday: 9:00 AM – 6:00 PM</p>
+        <p>Friday: 9:00 AM – 6:00 PM</p>
+        <p>Saturday: 10:00 AM – 2:00 PM</p>
+        <p>Sunday: Closed</p>
+    </div>
+    <div class="footer">
+        <div class="subscribe">
+            <label for="subscribe">SUBSCRIBE FOR UPDATES</label>
+            <div class="rightsubscribe">
+                <input class="email" type="email" name="email" id="email" value="example@gmail.com" required>
+                <input class="submit" type="submit">                
+            </div>
+        </div>
+        <hr style="margin: 50px 100px;">
+    </div>
+    <div class="downfooter">
+        <div class="footerlogo">
+            <img src="project2img/images_(1)_bg_removed.png.png" alt="">
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Cumque deleniti consectetur rerum sit amet consectetur adipisicing elit. Quos, error?</p>
+            <button>Purchase GOA</button>
+        </div>
+        <div class="downrightfooter">
+            <div class="links">
+                <h1>LINKS</h1>
+                <ul>
+                    <a href="index.html"><li>Home</li></a>
+                    <a href="aboutus.html"><li>About Us</li></a>
+                    <a href="contact.html"><li>Contact Us</li></a>
+                    <a href="register.html"><li>Register</li></a>
+                </ol>
+            </div>
+            <div class="legalinfo">
+                <h1>LEGAL INFO</h1>
+                <ul>
+                    <a href="#"><li>Privacy Police</li></a>
+                    <a href="#"><li>Terms of Service</li></a>
+                    <a href="#"><li>Cookie Policy</li></a>                
+                </ul>
+                <div class="download">
+                    <img src="project2img/pay/app.jpg" alt="">     
+                    <img src="project2img/pay/play.jpg" alt="">            
+                </div>
+            </div>              
+        </div>
+    </div>
+    <div class="bottomfooter">
+        © 2025 Goal Oriented Academy. All rights reserved.
+    </div>
+</body>
+</html>

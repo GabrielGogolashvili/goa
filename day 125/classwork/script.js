@@ -1,0 +1,6 @@
+let title = document.getElementById("title")
+let paragraph = document.getElementById("paragraph")
+let photo = document.getElementById("photo")
+console.log(title)
+console.log(paragraph)
+console.log(photo)
